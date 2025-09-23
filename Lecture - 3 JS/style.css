@@ -1,0 +1,51 @@
+.main-container{
+
+    height: 600px;
+    width:900px;
+    display:flex;
+  border: 2px solid black;
+  gap: 80px;
+  padding: 20px;
+}
+
+.first{
+
+     height: 400px;
+    width:400px;
+   
+     border: 2px solid black;
+}
+
+.second{
+
+   
+
+     height: 400px;
+    width:400px;
+    justify-content: center;
+    border: 2px solid rgb(200, 24, 24);
+}
+
+#button{
+
+  height:50px;
+  width:100px;
+  background-color: rgb(243, 162, 162);
+  border-radius: 8px;
+  cursor: pointer; 
+ 
+  margin-top: 100px;
+}
+#imag{
+   
+    height:400px;
+    width:330px;
+
+}
+
+#image{
+   
+    height:400px;
+    width:330px;
+
+}

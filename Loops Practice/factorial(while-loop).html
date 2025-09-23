@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Factorial</h1>
+    <input type="number" placeholder="Enter number">
+    <button>Print</button>
+    <p></p>
+
+<script>
+ let btn = document.querySelector("button");
+     btn.addEventListener('click', ()=>{
+
+       let num = document.querySelector("input").value;
+       console.log(num);
+       let fact = 1;
+
+       while(num > 1){
+         fact *= num;
+         num--;
+
+       }
+
+       document.querySelector("p").innerHTML = fact;
+      
+     });
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.main-container{
+
+   
+    height:600px;
+    width:500px;
+    border: 2px solid red;
+    border-radius: 8px;
+    margin:auto;
+    gap:20px;
+}
+
+.data-input{
+    
+     margin: 20px;
+     width:460px;
+     height:100px;
+     border: 2px solid yellow;
+    
+}
+
+.buttons-containor{
+    margin:auto;
+    margin-top:50px;
+    height:400px;
+    width:480px;
+    border: 2px solid green;
+}

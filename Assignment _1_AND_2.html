@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+       <title>Assignment - 1 </title>
+  </head>
+   <body>
+      <h1>Change Background color</h1>
+      <button>Click here</button>
+
+      <script>
+            let btn = document.getElementsByTagName("button")[0];
+            let e = document.getElementsByTagName("h1")[0];
+    e.addEventListener('mouseover',()=>{
+                      e.style.fontSize = "60px";
+                    });
+          
+              
+    
+                 btn.addEventListener('click',()=>{
+                  
+                  
+                      
+                      e.style.backgroundColor = "Yellow";
+                      e.textContent = "Background Color";
+                     
+                     btn.textContent = "Clicked"; 
+                 });
+
+               
+                    e.addEventListener('mouseout',()=>{
+                      e.style.fontSize = "30px";
+                    });
+          
+               
+ 
+
+                
+
+      </script>
+    </body>
+</html>
